@@ -22,5 +22,8 @@ WebUI.openBrowser(null)
 
 WebUI.navigateToUrl('https://kimiaindustri.fst.unja.ac.id/')
 
-WebUI.click(findTestObject('Page_Program Studi Kimia Industri  Inovasi Kimia untuk Industri Hijau/i_fa fa-twitter'))
+WebUI.verifyElementAttributeValue(findTestObject('Page_Program Studi Kimia Industri  Inovasi Kimia untuk Industri Hijau/a_Twitter'), 
+    'href', 'https://x.com/', 10)
+
+WebUI.click(findTestObject('Page_Program Studi Kimia Industri  Inovasi Kimia untuk Industri Hijau/a_Twitter'))
 
