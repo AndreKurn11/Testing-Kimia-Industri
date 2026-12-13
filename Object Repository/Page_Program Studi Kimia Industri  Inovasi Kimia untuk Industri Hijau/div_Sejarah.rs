@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Sejarah</name>
+   <tag></tag>
+   <elementGuidId>d9566b6e-ba5b-46b4-8b2c-902ad84f70cd</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[href=&quot;https\:\/\/kimiaindustri\.fst\.unja\.ac\.id\/sejarah\/&quot;] .title-content</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@href = 'https://kimiaindustri.fst.unja.ac.id/sejarah/']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' title-content ')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>82992c23-54b4-4cc0-a8dc-c5593c21e339</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>title-content</value>
+      <webElementGuid>c558c0df-7f4d-4b66-9725-bb6efa228ef1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Sejarah</value>
+      <webElementGuid>481fa058-e7a4-4fe9-b602-5125390df961</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-afc7887d0d7ca352f2d4f1772730a209</value>
+      <webElementGuid>0c44b648-91eb-41af-ae7b-3228975de185</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@href = 'https://kimiaindustri.fst.unja.ac.id/sejarah/']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' title-content ')]</value>
+      <webElementGuid>eab75df7-d56a-466a-9c65-2617fe4e2dea</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@href = 'https://kimiaindustri.fst.unja.ac.id/sejarah/']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' title-content ')]</value>
+      <webElementGuid>19795190-39fa-4bc1-8cb8-5c699e011027</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'Sejarah' or . = 'Sejarah')]</value>
+      <webElementGuid>dc3a2ab4-d74a-46f1-8a67-280405159e8c</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

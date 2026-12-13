@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_SIMPEG</name>
+   <tag></tag>
+   <elementGuidId>9eda280e-fd3c-4a35-9628-aff73a9b6ae1</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[href=&quot;https\:\/\/simpeg\.unja\.ac\.id\/&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@href = 'https://simpeg.unja.ac.id/']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>85dcd59d-7198-4d17-8712-a36cc08eeed1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>https://simpeg.unja.ac.id/</value>
+      <webElementGuid>4a758bb1-87ca-4f4a-a56c-38a36ce1821d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>SIMPEG</value>
+      <webElementGuid>854e6813-b2b9-46d0-8875-7c2bf1404264</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-cbca67d9e1d8d3740937a14597d62e94</value>
+      <webElementGuid>808bc20d-9f5f-4d55-bca4-dd3b1f2fbd49</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@href = 'https://simpeg.unja.ac.id/']</value>
+      <webElementGuid>176d0361-8b23-4e32-a115-6a3bdb311703</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@href = 'https://simpeg.unja.ac.id/']</value>
+      <webElementGuid>a2d51078-fa46-4011-8fdf-50736aecdba0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = 'https://simpeg.unja.ac.id/' and (text() = 'SIMPEG' or . = 'SIMPEG')]</value>
+      <webElementGuid>bbf0d0d1-e5f7-4cc0-a2a5-3c109178e894</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

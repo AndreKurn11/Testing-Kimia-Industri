@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_ELISTA</name>
+   <tag></tag>
+   <elementGuidId>9c71d71c-5b11-4770-a3b1-e36418d0d0da</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[href=&quot;https\:\/\/elista\.unja\.ac\.id\/&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@href = 'https://elista.unja.ac.id/']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>ea727cdf-38cd-4886-a387-8a6813ee41d2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>https://elista.unja.ac.id/</value>
+      <webElementGuid>3368436e-7ee2-40cd-a632-7b86b2ef1d4f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>ELISTA</value>
+      <webElementGuid>9add14bc-45c1-453d-a2a6-f7f6b2a1013c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-7aa3edce9582dbfd1c5c55f1c556711d</value>
+      <webElementGuid>11559901-1145-49b1-9236-6d23bf4ef97b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@href = 'https://elista.unja.ac.id/']</value>
+      <webElementGuid>6f74c4ac-192c-4f54-bd9e-df04d40eba52</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@href = 'https://elista.unja.ac.id/']</value>
+      <webElementGuid>037b84d6-9e52-4972-b585-b7a4c8461dfc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = 'https://elista.unja.ac.id/' and (text() = 'ELISTA' or . = 'ELISTA')]</value>
+      <webElementGuid>70a4b06a-9a65-4ed5-b492-76b4b38f4ea4</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

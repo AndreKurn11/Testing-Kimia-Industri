@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_SKPI</name>
+   <tag></tag>
+   <elementGuidId>59366fba-aa8c-41db-80fb-be20d299bac3</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[href=&quot;https\:\/\/skpi\.unja\.ac\.id\/&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@href = 'https://skpi.unja.ac.id/']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>07fd7a95-5d24-4dc8-b9d0-7f990bbf5c7a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>https://skpi.unja.ac.id/</value>
+      <webElementGuid>baf1da8f-a9e1-4bec-a0c4-74c412ce349d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>SKPI</value>
+      <webElementGuid>b3e1b9d4-8424-45f5-adad-4104857b436d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-a45bf92710d1af3466e01fe427f66705</value>
+      <webElementGuid>8cecd89f-494e-45ca-b245-6dcbb01eacaa</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@href = 'https://skpi.unja.ac.id/']</value>
+      <webElementGuid>b1345498-45b1-4ce9-b6b9-00bbed033d3a</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@href = 'https://skpi.unja.ac.id/']</value>
+      <webElementGuid>18deba5c-f561-4a46-a739-86ce56b96341</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = 'https://skpi.unja.ac.id/' and (text() = 'SKPI' or . = 'SKPI')]</value>
+      <webElementGuid>efce5bbf-40db-4b12-878c-45b241bc2933</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

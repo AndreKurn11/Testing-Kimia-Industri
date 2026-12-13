@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>img_Program Studi Kimia Industri</name>
+   <tag></tag>
+   <elementGuidId>24821097-1d1b-44bd-9620-bf9279edcb25</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.brand-default</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' brand-default ')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>img</value>
+      <webElementGuid>c44cb07c-7121-4527-acc4-78c09a3c03c1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>brand-default</value>
+      <webElementGuid>d56d706a-de8a-4433-b8d7-6529f207d1b2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>src</name>
+      <type>Main</type>
+      <value>https://kimiaindustri.fst.unja.ac.id/wp-content/uploads/2025/10/logo-header-website-2.png</value>
+      <webElementGuid>05cf0d15-ee66-46c7-a9e7-eb26b771b697</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>alt</name>
+      <type>Main</type>
+      <value>Program Studi Kimia Industri</value>
+      <webElementGuid>6a5a0a17-f202-42a0-ad2e-f2f65d3a6e0e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>decoding</name>
+      <type>Main</type>
+      <value>async</value>
+      <webElementGuid>0250d490-1d34-4e05-b3da-9b79ced98a0b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-480fad10c77650df007ceaad569ad192</value>
+      <webElementGuid>04c3d26b-d024-4458-82a9-4f8305f4e06b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' brand-default ')]</value>
+      <webElementGuid>b7178c23-2d70-4bfa-87dc-92b5bd683239</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' brand-default ')]</value>
+      <webElementGuid>e4734c63-de3d-4941-86df-19b193a360a9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//img[@src = 'https://kimiaindustri.fst.unja.ac.id/wp-content/uploads/2025/10/logo-header-website-2.png' and @alt = 'Program Studi Kimia Industri']</value>
+      <webElementGuid>f1a4da51-96f7-41bd-a49b-5f1066273aff</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

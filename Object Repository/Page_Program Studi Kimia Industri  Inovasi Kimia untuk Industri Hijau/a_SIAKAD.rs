@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_SIAKAD</name>
+   <tag></tag>
+   <elementGuidId>701983f3-ef93-4105-a729-c1d62b39f3b0</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[href=&quot;https\:\/\/siakad\.unja\.ac\.id\/&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@href = 'https://siakad.unja.ac.id/']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>4788d500-eda0-476c-a41e-1e80e45d2e13</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>https://siakad.unja.ac.id/</value>
+      <webElementGuid>d125bfc3-3e51-4fa9-802e-0d61f8cf162e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>SIAKAD</value>
+      <webElementGuid>faf9e2d8-86ea-4881-92cc-171c3b376173</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-0c601e990af5533f5e5b0ecb5f6ca76f</value>
+      <webElementGuid>d9021d49-f68a-425f-b366-c00db5cc5d7e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@href = 'https://siakad.unja.ac.id/']</value>
+      <webElementGuid>a5677478-5601-4303-be2c-2aa8cc5d8178</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@href = 'https://siakad.unja.ac.id/']</value>
+      <webElementGuid>6dcaaca6-8b27-4d33-823f-bf7eb2472441</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = 'https://siakad.unja.ac.id/' and (text() = 'SIAKAD' or . = 'SIAKAD')]</value>
+      <webElementGuid>7f36eeee-add4-456c-a9ff-1495a1092afc</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

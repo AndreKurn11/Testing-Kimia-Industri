@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Home</name>
+   <tag></tag>
+   <elementGuidId>54f3a722-b841-4426-8159-a413f45fea39</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.breadcrumb-item:nth-child(1) [href=&quot;https\:\/\/kimiaindustri\.fst\.unja\.ac\.id\/&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' breadcrumb-item ') and (position() = 1)]//*[@href = 'https://kimiaindustri.fst.unja.ac.id/']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>c876405e-4e83-4db8-91d6-9da3804b67ee</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>https://kimiaindustri.fst.unja.ac.id/</value>
+      <webElementGuid>7c07eaf8-1e72-40af-bcd9-9c440f0e6537</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Home</value>
+      <webElementGuid>bf0903ad-1415-43f1-abbd-69277613b1a7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-6210574934ef1fa6300a9168855b8fd1</value>
+      <webElementGuid>3d17315a-c2dc-4ba3-9552-b6de3786e6b0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' breadcrumb-item ') and (position() = 1)]//*[@href = 'https://kimiaindustri.fst.unja.ac.id/']</value>
+      <webElementGuid>8a942f50-5b46-447f-9625-6454f66a37a3</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' breadcrumb-item ') and (position() = 1)]//*[@href = 'https://kimiaindustri.fst.unja.ac.id/']</value>
+      <webElementGuid>ced84e2e-985a-4d48-832d-8d72d213b669</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = 'https://kimiaindustri.fst.unja.ac.id/' and (text() = 'Home' or . = 'Home')]</value>
+      <webElementGuid>00e17f59-4521-4647-9724-24d13b5ae027</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

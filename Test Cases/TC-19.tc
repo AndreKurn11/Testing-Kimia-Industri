@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-19</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>muhammad andre</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>muhammad andre</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>b9cb8168-405b-492e-a6e4-acf397447fcf</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>b9cb8168-405b-492e-a6e4-acf397447fcf</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f1157ad7-0525-4c3a-afb0-bc702e288b0e</testCaseGuid>
+</TestCaseEntity>

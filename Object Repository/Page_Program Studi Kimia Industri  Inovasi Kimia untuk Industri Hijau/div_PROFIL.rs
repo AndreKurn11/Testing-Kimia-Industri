@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_PROFIL</name>
+   <tag></tag>
+   <elementGuidId>e35f67ac-599b-47e4-8ca4-155f857faa7c</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[title=&quot;PROFIL&quot;] .title-content</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@title = 'PROFIL']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' title-content ')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>4aa7e2a3-420a-4e80-99da-92386c00db06</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>title-content</value>
+      <webElementGuid>6e7ac2c3-e7eb-48fd-8763-5cb6fd6244a9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>PROFIL</value>
+      <webElementGuid>192de50f-5e0e-4fe4-9669-8eafe5d5ce5c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-e4928fc1fe87b87bb91c17552ef29ea8</value>
+      <webElementGuid>0c9fb897-caf2-4617-9b6f-6737f5faabfd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@title = 'PROFIL']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' title-content ')]</value>
+      <webElementGuid>075f1ebc-7820-4a2b-8a4c-92d60595d277</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@title = 'PROFIL']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' title-content ')]</value>
+      <webElementGuid>aac7ebde-a545-4422-b7b2-ae36353317ea</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'PROFIL' or . = 'PROFIL')]</value>
+      <webElementGuid>56d3baa5-5396-44e4-9384-0adb190a8ef6</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
