@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_counter-responsv-wrap-7349</name>
+   <tag></tag>
+   <elementGuidId>e50c02af-99f6-4088-a706-da5229f195ad</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.vc_col-has-fill:nth-child(3) .stats-desc</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' vc_col-has-fill ') and (position() = 3)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' stats-desc ')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>4b91c53c-e392-4744-ac17-0be7d0c7dc7f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>stats-desc</value>
+      <webElementGuid>5980dcf5-14ca-417e-8c98-971f07da82d1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>counter-responsv-wrap-7349</value>
+      <webElementGuid>f7528238-e1d7-4973-a68a-87cf5d55d45f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>22Jurnal</value>
+      <webElementGuid>fa142939-5163-41f0-b800-c85690277ea4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-3bb47ceda086f3128d6eba16257449ac</value>
+      <webElementGuid>5520867a-7e97-44bd-8c15-9dcac17fe74a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' vc_col-has-fill ') and (position() = 3)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' stats-desc ')]</value>
+      <webElementGuid>724c72c0-208b-488e-a7e9-8eee3dff1690</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' vc_col-has-fill ') and (position() = 3)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' stats-desc ')]</value>
+      <webElementGuid>855ff17e-806d-49fd-ae94-9f7cca9aa949</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[@id = 'counter-responsv-wrap-7349' and (text() = '22Jurnal' or . = '22Jurnal')]</value>
+      <webElementGuid>214b3f2f-8e66-4de6-984d-95a818906346</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

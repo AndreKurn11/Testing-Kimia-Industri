@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_upb_row_bg</name>
+   <tag></tag>
+   <elementGuidId>047b814e-57fd-4aa8-b739-bc222c6fdc3b</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.wpb_fadeInUpBig.fadeInUpBig.animated [data-upb_br_animation=&quot;&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' wpb_fadeInUpBig ') and contains(concat(' ', normalize-space(@class), ' '), ' fadeInUpBig ') and contains(concat(' ', normalize-space(@class), ' '), ' animated ')]//*[@data-upb_br_animation = '']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>507c9201-f717-4f82-b182-9f89ee292954</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>upb_row_bg</value>
+      <webElementGuid>99a1377a-7095-442c-98c3-324af1226bde</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-bg-override</name>
+      <type>Main</type>
+      <value>0</value>
+      <webElementGuid>db925630-fa17-4c0b-babf-89444f9506af</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-2344f0ba532e8bcdf736a7734a1315d8</value>
+      <webElementGuid>bdae6a3b-a541-43c3-ba36-949124553c3c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' wpb_fadeInUpBig ') and contains(concat(' ', normalize-space(@class), ' '), ' fadeInUpBig ') and contains(concat(' ', normalize-space(@class), ' '), ' animated ')]//*[@data-upb_br_animation = '']</value>
+      <webElementGuid>2f5f397b-383e-4bbc-9a4c-ea261ddb63cd</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' wpb_fadeInUpBig ') and contains(concat(' ', normalize-space(@class), ' '), ' fadeInUpBig ') and contains(concat(' ', normalize-space(@class), ' '), ' animated ')]//*[@data-upb_br_animation = '']</value>
+      <webElementGuid>c0e9e02f-c24c-47f2-8a78-a7d8ffde8750</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

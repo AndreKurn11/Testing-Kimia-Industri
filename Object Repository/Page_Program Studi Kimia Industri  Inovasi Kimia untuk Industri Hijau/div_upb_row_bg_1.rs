@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_upb_row_bg_1</name>
+   <tag></tag>
+   <elementGuidId>d2ef15bb-3a19-4574-8ba1-f39720fc0532</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.wpb_fadeInUpBig.fadeInUpBig.animated.wpb_animate_when_almost_visible.vc_row-fluid.vc_row-has-fill:nth-child(7) [data-upb_br_animation=&quot;&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' wpb_fadeInUpBig ') and contains(concat(' ', normalize-space(@class), ' '), ' fadeInUpBig ') and contains(concat(' ', normalize-space(@class), ' '), ' animated ') and contains(concat(' ', normalize-space(@class), ' '), ' wpb_animate_when_almost_visible ') and contains(concat(' ', normalize-space(@class), ' '), ' vc_row-fluid ') and contains(concat(' ', normalize-space(@class), ' '), ' vc_row-has-fill ') and (position() = 7)]//*[@data-upb_br_animation = '']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>e3410067-e6a9-437a-b731-265c6aea445d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>upb_row_bg</value>
+      <webElementGuid>7a653146-2574-4b0c-8af4-c569e4bff27e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-bg-override</name>
+      <type>Main</type>
+      <value>0</value>
+      <webElementGuid>0a1b5be1-0fbb-424a-a0ac-2c9296111e60</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-4f65f09d238f07de4855b9413472b8af</value>
+      <webElementGuid>d99d7efe-de6a-4f10-a313-15e30987657b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' wpb_fadeInUpBig ') and contains(concat(' ', normalize-space(@class), ' '), ' fadeInUpBig ') and contains(concat(' ', normalize-space(@class), ' '), ' animated ') and contains(concat(' ', normalize-space(@class), ' '), ' wpb_animate_when_almost_visible ') and contains(concat(' ', normalize-space(@class), ' '), ' vc_row-fluid ') and contains(concat(' ', normalize-space(@class), ' '), ' vc_row-has-fill ') and (position() = 7)]//*[@data-upb_br_animation = '']</value>
+      <webElementGuid>b3549fe3-8a07-41a5-b6e2-047910a04dd9</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' wpb_fadeInUpBig ') and contains(concat(' ', normalize-space(@class), ' '), ' fadeInUpBig ') and contains(concat(' ', normalize-space(@class), ' '), ' animated ') and contains(concat(' ', normalize-space(@class), ' '), ' wpb_animate_when_almost_visible ') and contains(concat(' ', normalize-space(@class), ' '), ' vc_row-fluid ') and contains(concat(' ', normalize-space(@class), ' '), ' vc_row-has-fill ') and (position() = 7)]//*[@data-upb_br_animation = '']</value>
+      <webElementGuid>166223b8-b42e-4a6d-ace4-aceceb57e3f6</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

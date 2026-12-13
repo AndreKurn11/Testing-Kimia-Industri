@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_counter-responsv-wrap-4980</name>
+   <tag></tag>
+   <elementGuidId>b1ec9abe-efb3-48bc-a671-22d787767b49</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.vc_col-has-fill:nth-child(2) .stats-desc</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' vc_col-has-fill ') and (position() = 2)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' stats-desc ')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>093a1717-d32a-48ae-91a7-d957dee3adad</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>stats-desc</value>
+      <webElementGuid>f8aa1204-03f7-4933-a2d3-80d80ed118c8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>counter-responsv-wrap-4980</value>
+      <webElementGuid>d62901e7-0232-4a48-be66-96712ce2f695</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>66Mahasiswa Aktif</value>
+      <webElementGuid>2ab42a5e-aa60-4c9c-971c-072150d2bffb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-77ab847d4cd3c3d90d7dd0b6b27b69f8</value>
+      <webElementGuid>0f7c5e63-fd5e-4592-acdf-322bb79985d6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' vc_col-has-fill ') and (position() = 2)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' stats-desc ')]</value>
+      <webElementGuid>0dd30d6c-66c0-443c-a8d5-d5077be15d23</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' vc_col-has-fill ') and (position() = 2)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' stats-desc ')]</value>
+      <webElementGuid>239bd154-ab19-4eac-a3f4-98b5540b7b9d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[@id = 'counter-responsv-wrap-4980' and (text() = '66Mahasiswa Aktif' or . = '66Mahasiswa Aktif')]</value>
+      <webElementGuid>2a3af062-2eff-40aa-9489-a1f278934cbe</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

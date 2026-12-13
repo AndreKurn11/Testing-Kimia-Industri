@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_counter-responsv-wrap-9112</name>
+   <tag></tag>
+   <elementGuidId>b332d322-b659-4880-aeba-5a6941baf513</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.vc_col-has-fill:nth-child(4) .stats-desc</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' vc_col-has-fill ') and (position() = 4)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' stats-desc ')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>d1996994-c754-433a-b6b0-09efe62e535c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>stats-desc</value>
+      <webElementGuid>2f8c4385-be81-4d2b-9099-2e971807bb47</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>counter-responsv-wrap-9112</value>
+      <webElementGuid>f5af35f9-70cd-416a-9bff-785c31dd3881</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>118Alumni</value>
+      <webElementGuid>93adf89d-cbb0-47d4-b15a-c2d6ca09e56b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-58ff1f652271f93da035f3bf7af1e391</value>
+      <webElementGuid>28d8ea2c-285f-4d32-a704-d2c4f846ac40</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' vc_col-has-fill ') and (position() = 4)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' stats-desc ')]</value>
+      <webElementGuid>85a286f7-0073-42e1-af75-6cfd7a45ab2b</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' vc_col-has-fill ') and (position() = 4)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' stats-desc ')]</value>
+      <webElementGuid>6a996788-b32b-4ca0-910d-d59f2d07c519</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[@id = 'counter-responsv-wrap-9112' and (text() = '118Alumni' or . = '118Alumni')]</value>
+      <webElementGuid>2462cbff-8641-4745-ab41-106521350319</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

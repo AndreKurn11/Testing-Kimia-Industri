@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_upb_row_bg_2</name>
+   <tag></tag>
+   <elementGuidId>2caad952-92d2-479e-8354-674a0e896e01</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.wpb_fadeInUpBig.fadeInUpBig.animated.wpb_animate_when_almost_visible.vc_row-fluid.vc_row-has-fill:nth-child(9) .upb_row_bg</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' wpb_fadeInUpBig ') and contains(concat(' ', normalize-space(@class), ' '), ' fadeInUpBig ') and contains(concat(' ', normalize-space(@class), ' '), ' animated ') and contains(concat(' ', normalize-space(@class), ' '), ' wpb_animate_when_almost_visible ') and contains(concat(' ', normalize-space(@class), ' '), ' vc_row-fluid ') and contains(concat(' ', normalize-space(@class), ' '), ' vc_row-has-fill ') and (position() = 9)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' upb_row_bg ')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>3e7be69c-6ab8-4237-9e49-fe9f55ee2a8a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>upb_row_bg</value>
+      <webElementGuid>ff0dea69-f242-4794-882c-a419d7e5d3a4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-bg-override</name>
+      <type>Main</type>
+      <value>0</value>
+      <webElementGuid>d7a683b6-3588-4c60-b727-eb69c6c6102c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-86c271862223df8e6bde06c0f310eedb</value>
+      <webElementGuid>dbb4da2e-296e-44d2-9867-edb58dfa5216</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' wpb_fadeInUpBig ') and contains(concat(' ', normalize-space(@class), ' '), ' fadeInUpBig ') and contains(concat(' ', normalize-space(@class), ' '), ' animated ') and contains(concat(' ', normalize-space(@class), ' '), ' wpb_animate_when_almost_visible ') and contains(concat(' ', normalize-space(@class), ' '), ' vc_row-fluid ') and contains(concat(' ', normalize-space(@class), ' '), ' vc_row-has-fill ') and (position() = 9)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' upb_row_bg ')]</value>
+      <webElementGuid>a5789696-7a27-438b-8686-6ac073cc2713</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' wpb_fadeInUpBig ') and contains(concat(' ', normalize-space(@class), ' '), ' fadeInUpBig ') and contains(concat(' ', normalize-space(@class), ' '), ' animated ') and contains(concat(' ', normalize-space(@class), ' '), ' wpb_animate_when_almost_visible ') and contains(concat(' ', normalize-space(@class), ' '), ' vc_row-fluid ') and contains(concat(' ', normalize-space(@class), ' '), ' vc_row-has-fill ') and (position() = 9)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' upb_row_bg ')]</value>
+      <webElementGuid>d455fdf0-6707-465c-af76-53f871bdae7c</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

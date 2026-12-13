@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_wpb_wrapper</name>
+   <tag></tag>
+   <elementGuidId>f2a88f28-7c81-4553-a98d-396d46348441</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.wpb_gmaps_widget div.wpb_wrapper</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' wpb_gmaps_widget ')]//div[@class and contains(concat(' ', normalize-space(@class), ' '), ' wpb_wrapper ')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>e90781c5-9daa-495e-a8ca-c52647e2a3f4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>wpb_wrapper</value>
+      <webElementGuid>746d0da9-51e7-4665-8ba8-7c353f2be7c9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-fdb160a8c142239c465c622804335419</value>
+      <webElementGuid>ec033c17-d575-47ad-ba86-296a6e7ef735</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' wpb_gmaps_widget ')]//div[@class and contains(concat(' ', normalize-space(@class), ' '), ' wpb_wrapper ')]</value>
+      <webElementGuid>1598ac77-d717-4b73-adfb-ad9729dfdc1b</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' wpb_gmaps_widget ')]//div[@class and contains(concat(' ', normalize-space(@class), ' '), ' wpb_wrapper ')]</value>
+      <webElementGuid>7ace2e5d-4a15-4e28-b3e0-3ffb8628b760</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
